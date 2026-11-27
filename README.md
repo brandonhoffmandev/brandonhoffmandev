@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/brandon-hoffman-551657153/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:Brandon.hoffman.dev@outlook.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
@@ -72,8 +72,8 @@ I architect and ship **production-grade AI systems** — multi-agent orchestrati
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=dark&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=dark&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=brandonhoffmandev&show_icons=true&theme=dark&hide_border=true&count_private=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=brandonhoffmandev&layout=compact&theme=dark&hide_border=true" height="165" />
 </p>
 
 ---
@@ -82,6 +82,6 @@ I architect and ship **production-grade AI systems** — multi-agent orchestrati
 
 I'm always open to conversations with engineers, founders, and teams building serious AI products.
 
-- 💼 [LinkedIn](https://linkedin.com/in/YOUR-LINKEDIN)
+- 💼 [LinkedIn](https://www.linkedin.com/in/brandon-hoffman-551657153/)
 - ✉️ [Brandon.hoffman.dev@outlook.com](mailto:Brandon.hoffman.dev@outlook.com)
 - 📍 Fully Remote (U.S. Based)
